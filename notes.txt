@@ -1,0 +1,19 @@
+sep="+", end="="
+o/p = x+y+z=xyz
+
+\n
+o/p = next line
+
+
+print(type(<>))
+O/P = DATA type identification 
+
+//
+How many each person gets
+%
+How many are left over
+
+formate of f fucntino 
+print(f"{}")
+
+math.isclose
